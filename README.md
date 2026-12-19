@@ -19,6 +19,8 @@ python3 -m http.server 3000
 
 Static HTML and CSS. No build step.
 
-## Still to replace
+## Contact
 
-The phone number `(555) 014-2200` and email `hello@groundwork.studio` are placeholders.
+Phone: (904) 789-0714
+
+Still to replace: the email `hello@groundwork.studio` is a placeholder.
